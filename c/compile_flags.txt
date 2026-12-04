@@ -3,3 +3,5 @@
 -Wextra
 -Werror
 -Iinclude
+-include
+leetcode.h

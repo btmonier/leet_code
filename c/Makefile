@@ -3,7 +3,7 @@
 
 CC ?= cc
 CFLAGS := -std=c11 -Wall -Wextra -Werror -O1 -g -fsanitize=undefined
-CPPFLAGS := -Iinclude
+CPPFLAGS := -Iinclude -include leetcode.h
 LDLIBS := -lm
 
 BUILD := build
