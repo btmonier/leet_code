@@ -1,0 +1,15 @@
+{
+  "rust-analyzer.linkedProjects": ["${workspaceFolder}/rust/Cargo.toml"],
+  "rust-analyzer.cargo.extraEnv": {
+    "PATH": "${workspaceFolder}/.pixi/envs/default/bin:${env:PATH}"
+  },
+  "rust-analyzer.server.extraEnv": {
+    "PATH": "${workspaceFolder}/.pixi/envs/default/bin:${env:PATH}"
+  },
+  "C_Cpp.default.compilerPath": "${workspaceFolder}/.pixi/envs/default/bin/clang",
+  "C_Cpp.default.cStandard": "c11",
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/c/include",
+    "${workspaceFolder}/c/**"
+  ]
+}

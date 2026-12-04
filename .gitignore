@@ -1,0 +1,11 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# Rust
+/rust/target/
+
+# C
+/c/build/
+
+.DS_Store
