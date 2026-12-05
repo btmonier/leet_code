@@ -1,0 +1,6 @@
+#ifndef SOLUTION_00005_LONGEST_PALINDROMIC_SUBSTRING_H
+#define SOLUTION_00005_LONGEST_PALINDROMIC_SUBSTRING_H
+
+char *longestPalindrome(char *s);
+
+#endif
