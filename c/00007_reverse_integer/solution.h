@@ -1,0 +1,6 @@
+#ifndef SOLUTION_00007_REVERSE_INTEGER_H
+#define SOLUTION_00007_REVERSE_INTEGER_H
+
+int reverse(int x);
+
+#endif
